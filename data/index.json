@@ -1,0 +1,37 @@
+[
+  {
+    "municipio": "Ensenada",
+    "file": "ensenada.json",
+    "count": 16594
+  },
+  {
+    "municipio": "Mexicali",
+    "file": "mexicali.json",
+    "count": 32072
+  },
+  {
+    "municipio": "Playas de Rosarito",
+    "file": "playas-de-rosarito.json",
+    "count": 5482
+  },
+  {
+    "municipio": "San Felipe",
+    "file": "san-felipe.json",
+    "count": 1112
+  },
+  {
+    "municipio": "San Quintín",
+    "file": "san-quintin.json",
+    "count": 3586
+  },
+  {
+    "municipio": "Tecate",
+    "file": "tecate.json",
+    "count": 4108
+  },
+  {
+    "municipio": "Tijuana",
+    "file": "tijuana.json",
+    "count": 52750
+  }
+]
